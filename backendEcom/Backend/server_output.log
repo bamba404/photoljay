@@ -1,0 +1,7 @@
+
+> backend@1.0.0 dev
+> tsx watch src/server.ts
+
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+🚀 Serveur lancé sur http://localhost:3000
